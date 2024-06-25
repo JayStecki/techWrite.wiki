@@ -9,3 +9,5 @@ Welcome to the techWrite wiki!
 | and | relax | :D |
 
 ## Play with the Markdown
+
+![functional documentation - blogger]( )
