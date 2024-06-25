@@ -1,4 +1,9 @@
-# Hello World!
+# Table of content
+1. [Topic title](#hello-world)
+2. [Topic subtitle](#some-examples)
+3. [Project sharing](#share-and-cooperation)
+
+## Hello World!
 
 Welcome to the techWrite wiki!
 
@@ -8,7 +13,7 @@ Welcome to the techWrite wiki!
 | learn  | enjoy | it |
 | and | relax | :D |
 
-## Some examples
+### Some examples
 
 Basic explains of Blogger by Google - menu & the main feature.
 
@@ -16,10 +21,10 @@ Basic explains of Blogger by Google - menu & the main feature.
 
 ![task-oriented documentation - blogger](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAddNewPost.png)
 
-### Share and cooperation
+#### Share and cooperation
 
 Click the link to receive the email:
 
-[for the Herbert Haris](mailto:hary344@gmail.com)
+[for -> Herbert Haris](mailto:hary344@gmail.com)
 
 
