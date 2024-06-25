@@ -8,6 +8,8 @@ Welcome to the techWrite wiki!
 | learn  | enjoy | it |
 | and | relax | :D |
 
-## Play with the Markdown
+## Some examples
 
-![functional documentation - blogger ](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.pdf)
+![functional documentation - blogger ](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
+
+![task-oriented documentation - blogger]( )
