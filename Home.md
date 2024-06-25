@@ -13,6 +13,12 @@ Welcome to the techWrite wiki!
 | learn  | enjoy | it |
 | and | relax | :D |
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/default.jpg" width="300">
+</a>
+</div>
+
 ### Some examples
 
 Basic explains of Blogger by Google - menu & the main feature.
