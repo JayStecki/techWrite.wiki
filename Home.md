@@ -10,4 +10,4 @@ Welcome to the techWrite wiki!
 
 ## Play with the Markdown
 
-![functional documentation - blogger]( )
+![functional documentation - blogger ](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.pdf)
