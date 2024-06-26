@@ -44,12 +44,25 @@ Detailed instructions for particular usability in user panel.
 
 ### USER PANEL
 
-Quick explanation of user panel abilities and its structure.
-[functional documentation - blogger - example 1]( )
+Quick explanation of user panel abilities and how it is structured.
+![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
 ### ADDING A POST
 
+### Task brief
 
+Instruction for adding a new post on your blog.
 
+### Prerequisites
+
+To add a new post, there is obviously a need to create a blog, using blogger creator. After register and choose the title, author receive an access to user panel.
+
+### Step 1 - start writing
+
+To start write a new post, click the button 'ADD NEW POST'
+
+### Add and stylize new post - whole process
+
+![task-oriented documentation - add & edit a new post]( )
 
 
