@@ -25,7 +25,13 @@ Created blog will be shown in a web browser as a stylized page. The author have 
 
 ### Example
 
-Here are some examples of the blog page and cockpit page. As it seen, the cockpit subpage is always the same to simplify navigation.
+Here are some examples of the blog page and cockpit page. As it seen, the cockpit subpage is always the same - to simplify navigation.
+
+![functional documentation - blogger - example 1]( )
+
+![functional documentation - blogger - example 2]( )
+
+![functional documentation - blogger - example 3]( )
 
 ![functional documentation - blogger ](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
