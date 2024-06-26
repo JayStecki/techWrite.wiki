@@ -59,10 +59,12 @@ To add a new post, there is obviously a need to create a blog, using blogger cre
 
 ### Step 1 - start writing
 
-To start write a new post, click the button 'ADD NEW POST'
+To start write a new post, click the button '+ ADD NEW POST' at top left corner of the user panel's menu (click the hamburger button to fold or unfold the menu).
+
+### Step 2 - writing and stylizing the text
 
 ### Add and stylize new post - whole process
 
-![task-oriented documentation - add & edit a new post]( )
+![task-oriented documentation - add & edit a new post](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAddNewPost.png)
 
 
