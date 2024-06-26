@@ -2,6 +2,7 @@
 1. [Overview](#overview)
 > * [Who should read this guide?](#introduction)
 > * [Features, functionality and appearance](#features-functionality-and-appearance)
+> * [Appearance example](#appearance-example)
 2. [Topic subtitle](#some-examples)
 3. [Project sharing](#share-and-cooperation)
 
@@ -15,17 +16,21 @@ It contains explanation of some basic features and functionality, with the step-
 
 ### Features, functionality and appearance
 
-Created blog will be shown in a web browser as a stylized page. The author have also access to the cockpit - a subpage, where all of these creations are made. From the cockpit author can prepare and publish posts (write, stylize, add images & videos), choose the overall look of the blog, check the statisctics, manage the advertisments or other collaborations.
+Created blog will be shown in a web browser as a stylized page. The author have also access to the user panel - a subpage, where all of these creations are made. In user panel the author is able to:
+* prepare and publish posts (write, stylize, add images & videos),
+* choose the overall look of the blog,
+* check the statistics,
+* manage the advertisments or other collaborations.
 
-| Blog page | Cockpit subpage |
+| Blog page | User panel subpage |
 --- | ---
 | public| private |
 | showing content | preparing content |
 | interactions with readers | manage the processes |
 
-### Example
+### Appearance example
 
-Here are some examples of the blog page and cockpit page. As it seen, the cockpit subpage is always the same - to simplify navigation.
+Here are some views of the blog page and user panel subpage. As it seen, the user panel is always the same - to simplify it navigation. 
 
 ![functional documentation - blogger - example 1]( )
 
@@ -33,14 +38,11 @@ Here are some examples of the blog page and cockpit page. As it seen, the cockpi
 
 ![functional documentation - blogger - example 3]( )
 
-![functional documentation - blogger ](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
+## Running the blog
 
-![task-oriented documentation - blogger](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAddNewPost.png)
+### ADDING A POST
 
-#### Share and cooperation
 
-Click the link to receive the email:
 
-[for -> Herbert Haris](mailto:hary344@gmail.com)
 
 
