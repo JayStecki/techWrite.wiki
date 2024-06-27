@@ -112,7 +112,7 @@ In editor, the white space with flashing cursor is ready to fill in. Using the *
 | font size | - |
 | section type | - |
 
-![task oriented documentation - blogger - step 2](
+![task oriented documentation - blogger - step 2](https://github.com/JayStecki/techWrite/blob/main/bloggerPostMenu_2.png)
 
 ### Step 3 - attaching additionals
 
