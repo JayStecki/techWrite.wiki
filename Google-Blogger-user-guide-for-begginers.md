@@ -4,7 +4,8 @@
 > * [Features, functionality and appearance](#features-functionality-and-appearance)
 > * [Appearance example](#appearance-example)
 2. [Running the blog](#running-the-blog)
-> * [Userpanel](#user-panel)
+> * [User panel](#user-panel)
+> * [Blog style and adjustments](#blog-style-adjustments)
 > * [Adding a post](#adding-a-post)
 3. [Project sharing](#share-and-cooperation)
 
@@ -49,6 +50,37 @@ Detailed instructions for particular usability in user panel.
 Quick explanation of user panel abilities and structure.
 ![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
+### BLOG STYLE ADJUSTMENTS
+
+### Task brief
+
+Instruction how to set an overall style of the blog and customize the structure.
+
+### Prerequsites
+
+To set an overall style of the blog, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to make setups.
+
+### Step 1 - choosing a style
+
+To set an overall style of the blog, click the **'THEME'** button from the left vertical menu. From the library of themes choose suitable style. After that at, the top of the list there is also possibility to customize the selected theme - by clicking the **'CUSTOMIZE'** button. New window with edit options will appear immediately.
+
+### Step 2 - customize the theme
+
+In theme editor there is possibility to change some specific features:
+
+| Background | Main page | Gadgets |
+--- | --- | ---
+| use picture | section background color | 'about me' switch on/of |
+| color for main motive | section font color | 'pages' switch on/of |
+| - | section font size | 'archives' switch on/of |
+| - | section link color | 'reccommended post' switch on/of |
+| - | section buttons color | 'popular posts' switch on/of |
+| - | side panel width | 'header, subheader' switch on/of |
+| - | main section width | 'finder' switch on/of |
+| - | - | 'report abuse' switch on/of |
+
+To finish or reset the presets, click one of the **ICON BUTTON** in right lower corner (arrow-sheet to reset, disk to save the changes).
+
 ### ADDING A POST
 
 ### Task brief
@@ -57,7 +89,7 @@ Instruction how to add a new post for the blog.
 
 ### Prerequisites
 
-To add a new post, obviously **there is a need to create the blog**, using blogger creator. After register and choose the title, author receive an access to user panel, where is able to add a new post.
+To add a new post, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to add a new post.
 
 ### Step 1 - start writing
 
