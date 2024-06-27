@@ -65,18 +65,38 @@ To start preparing a new post, click the button **'+ ADD NEW POST'** - at top le
 
 ### Step 2 - writing and stylizing the text
 
-In editor, the white space with flashing cursor is ready to fill in. Using the **upper, horizontal bar,** there is a possibility to organize and stylize text with common features:
+In editor, the white space with flashing cursor is ready to fill in. Using the **upper horizontal bar,** there is a possibility to organize and stylize text with common features:
 
-| organize | stylization | additional |
---- | --- | ---
-| set language | bold text | add new link |
-| choose text direction | itallic text | add new link |
-| choose justification | underline text | add new picture |
-| add blockquote | crossed text | add new video |
-| add numbered list | highlight text | add symbol and icon |
-| font type | - | - |
-| font size | - | - |
-| section type | - | - |
+| Organize | Stylization |
+--- | --- 
+| set language | bold text |
+| choose text direction | itallic text |
+| choose justification | underline text |
+| add blockquote | crossed text |
+| add numbered list | highlight text |
+| font type | - |
+| font size | - |
+| section type | - |
+
+### Step 3 - attaching additionals
+
+In editor, by the **upper horizontal bar**, there is also possiblity to expand text with:
+* add new link,
+* add new picture,
+* add new video, 
+* add symbol and icon.
+After that, under every object an **additional menu** will appear - to help place it in rigt order or modify (size, justification, description).
+
+### Step 4 - title, tags, preview and publishing
+
+Over the upper horizontal bar, there is **a row to type the title**. On the **right vertical menu**, there is a place to put some information about the post:
+* adding tags,
+* setting date and time,
+* creating direct link,
+* choosing localization,
+* choosing option for comments (allow, don't allow but show existing, don't allow and hide existing).
+
+Before publishing the post, there is possibility to check the preview - just **click the button 'PREVIEW'** on the top of right vertical menu. In top rigt corner of this menu, there is also an **orange button 'PUBLISH'** to complete the task.
 
 ### Add and stylize new post - whole process
 
