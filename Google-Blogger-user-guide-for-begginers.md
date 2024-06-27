@@ -5,7 +5,7 @@
 > * [Appearance example](#appearance-example)
 2. [Running the blog](#running-the-blog)
 > * [User panel](#user-panel)
-> * [Blog style and adjustments](#blog-style-adjustments)
+> * [Blog style adjustments](#blog-style-adjustments)
 > * [Adding a post](#adding-a-post)
 3. [Project sharing](#share-and-cooperation)
 
@@ -43,7 +43,7 @@ Here are some views of the blog page and user panel subpage. As it seen, the use
 
 ## Running the blog
 
-Detailed instructions for particular usability in user panel.
+Detailed instructions for particular usability from user panel.
 
 ### USER PANEL
 
@@ -62,7 +62,7 @@ To set an overall style of the blog, obviously **there is a need to create the b
 
 ### Step 1 - choosing a style
 
-To set an overall style of the blog, click the **'THEME'** button from the left vertical menu. From the library of themes choose suitable style. After that at, the top of the list there is also possibility to customize the selected theme - by clicking the **'CUSTOMIZE'** button. New window with edit options will appear immediately.
+To set an overall style of the blog, click the **'THEME'** button in the left vertical menu. From the library of themes choose suitable style. After that at, the top of the list there is also possibility to customize the selected theme - by clicking the **'CUSTOMIZE'** button. New window with edit options will appear immediately.
 
 ### Step 2 - customize the theme
 
