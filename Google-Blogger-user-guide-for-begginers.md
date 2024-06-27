@@ -123,6 +123,8 @@ In editor, by the **upper horizontal bar**, there is also possiblity to expand t
 * add symbol and icon.
 After that, under every object an **additional menu** will appear - to help place it in rigt order or modify (size, justification, description).
 
+![tod - blggr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_2b.png)
+
 ### Step 4 - title, tags, preview and publishing
 
 Over the upper horizontal bar, there is a **row to type the title**. On the **right vertical menu**, there is a place to put some information about the post:
