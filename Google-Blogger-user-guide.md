@@ -89,14 +89,14 @@ After that, under every object an **additional menu** will appear - to help plac
 
 ### Step 4 - title, tags, preview and publishing
 
-Over the upper horizontal bar, there is **a row to type the title**. On the **right vertical menu**, there is a place to put some information about the post:
+Over the upper horizontal bar, there is a **row to type the title**. On the **right vertical menu**, there is a place to put some information about the post:
 * adding tags,
 * setting date and time,
 * creating direct link,
 * choosing localization,
 * choosing option for comments (allow, don't allow but show existing, don't allow and hide existing).
 
-Before publishing the post, there is possibility to check the preview - just **click the button 'PREVIEW'** on the top of right vertical menu. In top rigt corner of this menu, there is also an **orange button 'PUBLISH'** to complete the task.
+Before publishing the post, there is possibility to check the preview - just **click the button 'PREVIEW'** on the top of right vertical menu. In top rigt corner of this menu, there is also an **orange button 'PUBLISH'** to complete the task. After publishing blogger will automatically switch to user panel, where the list of existing post is created.
 
 ### Add and stylize new post - whole process
 
