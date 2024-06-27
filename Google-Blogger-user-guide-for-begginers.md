@@ -93,7 +93,7 @@ To add a new post, obviously **there is a need to create the blog**, using blogg
 
 ### Step 1 - start writing
 
-To start preparing a new post, click the button **'+ ADD NEW POST'** - at top left corner of the user panel's menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will pop-up immediately.
+To start preparing a new post, click the button **'+ ADD NEW POST'** - at top left corner of the user panel's menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
 
 ### Step 2 - writing and stylizing the text
 
