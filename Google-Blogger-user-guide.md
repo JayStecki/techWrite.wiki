@@ -3,7 +3,9 @@
 > * [Who should read this guide?](#introduction)
 > * [Features, functionality and appearance](#features-functionality-and-appearance)
 > * [Appearance example](#appearance-example)
-2. [Topic subtitle](#some-examples)
+2. [Running the blog](#running-the-blog)
+> * [Userpanel](#user-panel)
+> * [Adding a post](#adding-a-post)
 3. [Project sharing](#share-and-cooperation)
 
 ## Overview
@@ -44,24 +46,37 @@ Detailed instructions for particular usability in user panel.
 
 ### USER PANEL
 
-Quick explanation of user panel abilities and how it is structured.
+Quick explanation of user panel abilities and structure.
 ![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
 ### ADDING A POST
 
 ### Task brief
 
-Instruction for adding a new post on your blog.
+Instruction how to add a new post for the blog.
 
 ### Prerequisites
 
-To add a new post, there is obviously a need to create a blog, using blogger creator. After register and choose the title, author receive an access to user panel.
+To add a new post, obviously **there is a need to create the blog**, using blogger creator. After register and choose the title, author receive an access to user panel, where is able to add a new post.
 
 ### Step 1 - start writing
 
-To start write a new post, click the button '+ ADD NEW POST' at top left corner of the user panel's menu (click the hamburger button to fold or unfold the menu).
+To start preparing a new post, click the button **'+ ADD NEW POST'** - at top left corner of the user panel's menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will pop-up immediately.
 
 ### Step 2 - writing and stylizing the text
+
+In editor, the white space with flashing cursor is ready to fill in. Using the **upper, horizontal bar,** there is a possibility to organize and stylize text with common features:
+
+| organize | stylization | additional |
+--- | --- | ---
+| set language | bold text | add new link |
+| choose text direction | itallic text | add new link |
+| choose justification | underline text | add new picture |
+| add blockquote | crossed text | add new video |
+| add numbered list | highlight text | add symbol and icon |
+| font type | - | - |
+| font size | - | - |
+| section type | - | - |
 
 ### Add and stylize new post - whole process
 
