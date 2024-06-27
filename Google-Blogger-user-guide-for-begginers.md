@@ -95,6 +95,8 @@ To add a new post, obviously **there is a need to create the blog**, using blogg
 
 To start preparing a new post, click the button **'+ ADD NEW POST'** - at top left corner of the user panel's menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
 
+![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPanelMenu_2.png)
+
 ### Step 2 - writing and stylizing the text
 
 In editor, the white space with flashing cursor is ready to fill in. Using the **upper horizontal bar,** there is a possibility to organize and stylize text with common features:
@@ -109,6 +111,8 @@ In editor, the white space with flashing cursor is ready to fill in. Using the *
 | font type | - |
 | font size | - |
 | section type | - |
+
+![task oriented documentation - blogger - step 2](
 
 ### Step 3 - attaching additionals
 
