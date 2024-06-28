@@ -139,9 +139,9 @@ In editor, also at the **upper horizontal bar**, there is possiblity to expand t
 * add new picture,
 * add new video, 
 * add symbol and icon.
-After that, under every object an **additional menu** will appear - to help place it in rigt order or modify (size, justification, description).
+After that, under every object an **additional menu** will appear - to help place it in right order or modify (size, justification, description).
 
-![tod - blggr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_2b.png)
+![TOD - blggr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_2b.png)
 
 ### Step 4 - title, tags, preview and publishing
 
@@ -152,7 +152,7 @@ Over the upper horizontal bar, there is a **row to type the title**. On the **ri
 * choosing localization,
 * choosing option for comments (allow / don't allow but show existing / don't allow and hide existing).
 
-![TOD - blogger - add infos to a new post]( )
+![TOD - blogger - stp 4]( )
 
 Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there, is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, blogger will automatically switch to user panel and update the list of existing posts.
 
