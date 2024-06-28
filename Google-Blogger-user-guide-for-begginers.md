@@ -50,7 +50,7 @@ Here are some views of the blog page and user panel subpage. On the web almost e
 
 ## Running the blog
 
-Detailed instructions to work with Blogger.
+Detailed instructions to appropriate work with Blogger.
 
 ### USER PANEL
 
@@ -62,7 +62,7 @@ Quick explanation of user panel abilities and structure.
 
 ### Task brief
 
-Instruction how to set an overall style of the blog and customize the structure in two versions:
+Instruction how to set an overall style of the blog and customize the structure - in two versions:
 * all-in-one,
 * step-by-step.
 
