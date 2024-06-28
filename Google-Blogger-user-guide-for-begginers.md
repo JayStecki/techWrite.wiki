@@ -113,7 +113,7 @@ The whole process of adding and stylizing a new post.
 
 To start preparing a new post, click the button **'+ ADD NEW POST'** at the top of user panel menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
 
-![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPanel_1a.png)
+![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPostAdd_1.png)
 
 ### Step 2 - writing and stylizing the text
 
@@ -151,6 +151,8 @@ Over the upper horizontal bar, there is a **row to type the title**. On the **ri
 * creating direct link,
 * choosing localization,
 * choosing option for comments (allow / don't allow but show existing / don't allow and hide existing).
+
+![TOD - blogger - add infos to a new post]( )
 
 Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there, is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, blogger will automatically switch to user panel and update the list of existing posts.
 
