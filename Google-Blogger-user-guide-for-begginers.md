@@ -85,17 +85,25 @@ To finish or reset the presets, click one of the **ICON BUTTONS** in right lower
 
 ### Task brief
 
-Instruction how to add a new post for the blog.
+Instruction how to add a new post for the blog in two versions:
+* all-in-one,
+* step-by-step.
 
 ### Prerequisites
 
 To add a new post, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to add a new post.
 
+### All-in-one instruction
+
+The whole process of adding and stylizing a new post.
+
+![task-oriented documentation - add & edit a new post](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAddNewPost.png)
+
 ### Step 1 - start writing
 
 To start preparing a new post, click the button **'+ ADD NEW POST'** - at top left corner of the user panel's menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
 
-![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPanelMenu_2.png)
+![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPanel_1a.png)
 
 ### Step 2 - writing and stylizing the text
 
@@ -135,9 +143,5 @@ Over the upper horizontal bar, there is a **row to type the title**. On the **ri
 * choosing option for comments (allow, don't allow but show existing, don't allow and hide existing).
 
 Before publishing the post, there is possibility to check the preview - just **click the button 'PREVIEW'** on the top of right vertical menu. In top rigt corner of this menu, there is also an **orange button 'PUBLISH'** to complete the task. After publishing blogger will automatically switch to user panel, where the list of existing post is created.
-
-### Add and stylize new post - whole process
-
-![task-oriented documentation - add & edit a new post](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAddNewPost.png)
 
 
