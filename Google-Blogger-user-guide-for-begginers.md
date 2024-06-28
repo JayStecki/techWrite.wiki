@@ -11,20 +11,22 @@
 
 ## Overview
 
-Blogger by Google is a web platform to easily blogging on the Internet. To start creating a blog, go to Blogger page and create Google account (if you're Google user already - just verify it):
+Blogger by Google is a web platform to easily blogging on the Internet. To start creating a blog, go to Blogger page and register Google account (if you're already Google user - just verify it):
 
 https://www.blogger.com/about/?bpli=1
+
+![create a blog on Blogger](https://github.com/JayStecki/techWrite/blob/main/blogger_accountCreate.png)
 
 ### Introduction
 
 This guide is dedicated to new users, who wants to start their own adventure with blogging.
-It contains explanation of few basic features/functionality and detailed instructions how to use them. Instructions are in two versions:
-* all-in-once,
+It contains explanation of few basic features/functionality and detailed instructions how to use them efectively. Those instructions are in two versions:
+* all-in-one,
 * step-by-step.
 
 ### Features, functionality and appearance
 
-Created blog will be shown in a web browser as a stylized page. The author have also access to the **user panel** - a subpage, where all of these creations are made. In user panel the author is able to:
+Created blog will be shown in a web browser as a stylized web page. The author have also access to the **user panel** - a subpage, where all of these creations are made. In user panel the author is able to:
 * prepare and publish posts (write, stylize, add images & videos),
 * choose the overall look of the blog,
 * check the statistics,
@@ -38,7 +40,7 @@ Created blog will be shown in a web browser as a stylized page. The author have 
 
 ### Appearance example
 
-Here are some views of the blog page and user panel subpage. On the web, almost every blog page have a different look - but the user panel subpage keep it always the same (to simplify the navigation).
+Here are some views of the blog page and user panel subpage. On the web almost every blog page have a different look - but user panel is always the same (to simplify the navigation).
 
 ![functional documentation - blogger - example 1](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%201.png)
 
@@ -48,22 +50,29 @@ Here are some views of the blog page and user panel subpage. On the web, almost 
 
 ## Running the blog
 
-Detailed instructions for particular usability from user panel.
+Detailed instructions to work with Blogger.
 
 ### USER PANEL
 
 Quick explanation of user panel abilities and structure.
+
 ![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
 ### BLOG STYLE ADJUSTMENTS
 
 ### Task brief
 
-Instruction how to set an overall style of the blog and customize the structure.
+Instruction how to set an overall style of the blog and customize the structure in two versions:
+* all-in-one,
+* step-by-step.
 
 ### Prerequsites
 
-To set an overall style of the blog, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to make setups.
+To set an overall style of the blog, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to make all the setups.
+
+### All-in-one instruction
+
+![TOD - blogger - choose overall look]( )
 
 ### Step 1 - choosing a style
 
