@@ -42,11 +42,7 @@ Created blog will be shown in a web browser as a stylized web page. The author h
 
 Here are some views of the blog page and user panel subpage. On the web almost every blog page have a different look - but user panel is always the same (to simplify the navigation).
 
-![functional documentation - blogger - example 1](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%201.png)
-
-![functional documentation - blogger - example 2](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%202.png)
-
-![functional documentation - blogger - example 3](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%203.png)
+![functional documentation - blogger - example 1](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%204.png)
 
 ## Running the blog
 
