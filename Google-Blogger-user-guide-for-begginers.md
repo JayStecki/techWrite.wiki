@@ -93,6 +93,12 @@ In theme editor there is possibility to change some specific features:
 
 To reset or finish the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
 
+![Stlz - blgr - stp 2]( )
+
+### Customizing examples
+
+![Stlz - blgr - stp 2 - ex 1]( )
+
 ### ADDING A POST
 
 ### Task brief
