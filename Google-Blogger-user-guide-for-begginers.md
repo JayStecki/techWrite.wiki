@@ -152,8 +152,8 @@ Over the upper horizontal bar, there is a **row to type the title**. On the **ri
 * choosing localization,
 * choosing option for comments (allow / don't allow but show existing / don't allow and hide existing).
 
-![TOD - blogger - stp 4]( )
+![TOD - blogger - stp 4](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_7.png)
 
-Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there, is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, blogger will automatically switch to user panel and update the list of existing posts.
+Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, blogger will automatically switch to user panel and update the list of existing posts.
 
-
+![TOD - blogger - stp 4+]( )
