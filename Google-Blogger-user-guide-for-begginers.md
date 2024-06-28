@@ -74,20 +74,22 @@ To set an overall style of the blog, obviously **there is a need to create the b
 
 To set an overall style of the blog, click the **'THEME'** button in the left vertical menu. From the library of themes choose suitable style. After that, there is also possibility to customize it - by clicking the **'CUSTOMIZE'** button at the top of the list. New window with edit options will appear immediately.
 
+![Stlz - blgr - stp 1](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_1_V1.png)
+
 ### Step 2 - customize the theme
 
 In theme editor there is possibility to change some specific features:
 
 | Background | Main page | Gadgets |
 --- | --- | ---
-| use picture | section background color | 'about me' switch on/of |
-| color for main motive | section font color | 'pages' switch on/of |
-| - | section font size | 'archives' switch on/of |
-| - | section link color | 'reccommended post' switch on/of |
-| - | section buttons color | 'popular posts' switch on/of |
-| - | side panel width | 'header, subheader' switch on/of |
-| - | main section width | 'finder' switch on/of |
-| - | - | 'report abuse' switch on/of |
+| use picture | section background color | 'about me' switch on/off |
+| color for main motive | section font color | 'pages' switch on/off |
+| - | section font size | 'archives' switch on/off |
+| - | section link color | 'reccommended post' switch on/off |
+| - | section buttons color | 'popular posts' switch on/off |
+| - | side panel width | 'header, subheader' switch on/off |
+| - | main section width | 'finder' switch on/off |
+| - | - | 'report abuse' switch on/off |
 
 To reset or finish the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
 
