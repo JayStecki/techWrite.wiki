@@ -50,7 +50,7 @@ Detailed instructions to appropriate work with Blogger.
 
 ### USER PANEL
 
-Quick explanation of user panel abilities and structure.
+Author's workplace. Quick explanation of user panel abilities and structure.
 
 ![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
