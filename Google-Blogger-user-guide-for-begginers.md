@@ -116,7 +116,7 @@ In editor, the white space with flashing cursor is ready to fill in. Using the *
 
 ### Step 3 - attaching additionals
 
-In editor, by the **upper horizontal bar**, there is also possiblity to expand text with:
+In editor, also at the **upper horizontal bar**, there is possiblity to expand text with:
 * add new link,
 * add new picture,
 * add new video, 
