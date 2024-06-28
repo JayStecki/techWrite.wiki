@@ -97,7 +97,7 @@ To reset or finish the presets, click one of the **ICON BUTTONS** in right lower
 
 ### Customizing examples
 
-![Stlz - blgr - stp 2 - ex 1]( )
+![Stlz - blgr - stp 2 - ex 1](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_2.png)
 
 ### ADDING A POST
 
