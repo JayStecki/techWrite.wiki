@@ -79,7 +79,7 @@ In theme editor there is possibility to change some specific features:
 | - | main section width | 'finder' switch on/of |
 | - | - | 'report abuse' switch on/of |
 
-To finish or reset the presets, click one of the **ICON BUTTON** in right lower corner (arrow-sheet to reset, disk to save the changes).
+To finish or reset the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset, 'disk' to save the changes).
 
 ### ADDING A POST
 
