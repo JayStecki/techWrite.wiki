@@ -11,7 +11,7 @@
 
 ## Overview
 
-Blogger by Google is a web platform to easily blogging on the Internet. To start creating a blog, go to Blogger page and register Google account (if you're already Google user - just verify it):
+Blogger by Google is a web platform to easily blogging on the Internet. **To start** creating a blog, **go to Blogger page** and register Google account (if you're already Google user - just verify it):
 
 https://www.blogger.com/about/?bpli=1
 
@@ -27,9 +27,9 @@ It contains explanation of few basic features/functionality and detailed instruc
 ### Features, functionality and appearance
 
 Created blog will be shown in a web browser as a stylized web page. The author have also access to the **user panel** - a subpage, where all of these creations are made. In user panel the author is able to:
-* prepare and publish posts (write, stylize, add images & videos),
 * choose the overall look of the blog,
-* check the statistics,
+* prepare and publish posts (write, stylize, add images & videos),
+* check the posts and general statistics,
 * manage the advertisments or other collaborations.
 
 | Blog page | User panel subpage |
@@ -72,7 +72,7 @@ To set an overall style of the blog, obviously **there is a need to create the b
 
 ### Step 1 - choosing a style
 
-To set an overall style of the blog, click the **'THEME'** button in the left vertical menu. From the library of themes choose suitable style. After that at, the top of the list there is also possibility to customize the selected theme - by clicking the **'CUSTOMIZE'** button. New window with edit options will appear immediately.
+To set an overall style of the blog, click the **'THEME'** button in the left vertical menu. From the library of themes choose suitable style. After that, there is also possibility to customize it - by clicking the **'CUSTOMIZE'** button at the top of the list. New window with edit options will appear immediately.
 
 ### Step 2 - customize the theme
 
@@ -95,7 +95,7 @@ To finish or reset the presets, click one of the **ICON BUTTONS** in right lower
 
 ### Task brief
 
-Instruction how to add a new post for the blog in two versions:
+Instruction how to add a new post for the blog - in two versions:
 * all-in-one,
 * step-by-step.
 
@@ -111,7 +111,7 @@ The whole process of adding and stylizing a new post.
 
 ### Step 1 - start writing
 
-To start preparing a new post, click the button **'+ ADD NEW POST'** - at top left corner of the user panel's menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
+To start preparing a new post, click the button **'+ ADD NEW POST'** at the top of user panel menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
 
 ![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPanel_1a.png)
 
@@ -145,13 +145,13 @@ After that, under every object an **additional menu** will appear - to help plac
 
 ### Step 4 - title, tags, preview and publishing
 
-Over the upper horizontal bar, there is a **row to type the title**. On the **right vertical menu**, there is a place to put some information about the post:
+Over the upper horizontal bar, there is a **row to type the title**. On the **right vertical menu**, there is a place to put some informations about the post, including:
 * adding tags,
 * setting date and time,
 * creating direct link,
 * choosing localization,
-* choosing option for comments (allow, don't allow but show existing, don't allow and hide existing).
+* choosing option for comments (allow / don't allow but show existing / don't allow and hide existing).
 
-Before publishing the post, there is possibility to check the preview - just **click the button 'PREVIEW'** on the top of right vertical menu. In top rigt corner of this menu, there is also an **orange button 'PUBLISH'** to complete the task. After publishing blogger will automatically switch to user panel, where the list of existing post is created.
+Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there, is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, blogger will automatically switch to user panel and update the list of existing posts.
 
 
