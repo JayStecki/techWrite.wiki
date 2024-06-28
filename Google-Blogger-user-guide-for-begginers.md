@@ -89,7 +89,7 @@ In theme editor there is possibility to change some specific features:
 | - | main section width | 'finder' switch on/of |
 | - | - | 'report abuse' switch on/of |
 
-To finish or reset the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset, 'disk' to save the changes).
+To reset or finish the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
 
 ### ADDING A POST
 
@@ -154,6 +154,11 @@ Over the upper horizontal bar, there is a **row to type the title**. On the **ri
 
 ![TOD - blogger - stp 4](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_7.png)
 
-Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, blogger will automatically switch to user panel and update the list of existing posts.
+Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, Blogger will automatically switch to user panel and update the list of existing posts.
 
-![TOD - blogger - stp 4+]( )
+| Preview mode | Publish mode |
+--- | ---
+| private | public |
+| preview on various devices (menu at the bottom) | automatically fit to various devices |
+
+![TOD - blogger - stp 4+](https://github.com/JayStecki/techWrite/blob/main/bloggerPostAdd_2.png)
