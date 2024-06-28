@@ -93,11 +93,11 @@ In theme editor there is possibility to change some specific features:
 
 To reset or finish the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
 
-![Stlz - blgr - stp 2]()
+![Stlz - blgr - stp 2](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_2.png)
 
 ### Customizing examples
 
-![Stlz - blgr - stp 2 - ex 1](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_2.png)
+![Stlz - blgr - stp 2 - ex 1]()
 
 ### ADDING A POST
 
