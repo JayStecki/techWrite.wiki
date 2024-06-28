@@ -11,15 +11,20 @@
 
 ## Overview
 
+Blogger by Google is a web platform to easily blogging on the Internet. To start creating a blog, go to Blogger page and create Google account (if you're Google user already - just verify it):
+
+https://www.blogger.com/about/?bpli=1
+
 ### Introduction
 
-Blogger by Google is a web platform to easily blogging on the Internet.
 This guide is dedicated to new users, who wants to start their own adventure with blogging.
-It contains explanation of some basic features and functionality, with the step-by-step instructions how to use them.
+It contains explanation of few basic features/functionality and detailed instructions how to use them. Instructions are in two versions:
+* all-in-once,
+* step-by-step.
 
 ### Features, functionality and appearance
 
-Created blog will be shown in a web browser as a stylized page. The author have also access to the user panel - a subpage, where all of these creations are made. In user panel the author is able to:
+Created blog will be shown in a web browser as a stylized page. The author have also access to the **user panel** - a subpage, where all of these creations are made. In user panel the author is able to:
 * prepare and publish posts (write, stylize, add images & videos),
 * choose the overall look of the blog,
 * check the statistics,
@@ -33,7 +38,7 @@ Created blog will be shown in a web browser as a stylized page. The author have 
 
 ### Appearance example
 
-Here are some views of the blog page and user panel subpage. As it seen, the user panel is always the same - to simplify it navigation. 
+Here are some views of the blog page and user panel subpage. On the web, almost every blog page have a different look - but the user panel subpage keep it always the same (to simplify the navigation).
 
 ![functional documentation - blogger - example 1](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%201.png)
 
