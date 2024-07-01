@@ -40,7 +40,7 @@ Created blog will be shown in a web browser as a stylized web page. The author h
 
 ### Appearance example
 
-Here are some views of the blog page and user panel subpage. On the web almost every blog page have a different look - but user panel is always the same (to simplify the navigation).
+Here are some views of the blog page and user panel subpage. On the web, almost every blog page have a fairly different look - but user panel is always the same (to simplify the navigation).
 
 ![functional documentation - blogger - example 1](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerAppearence_Example%204.png)
 
@@ -50,7 +50,7 @@ Detailed instructions to appropriate work with Blogger.
 
 ### USER PANEL
 
-Author's workplace. Quick explanation of user panel abilities and structure.
+The author's workplace. Quick explanation of user panel abilities and structure.
 
 ![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
@@ -58,13 +58,13 @@ Author's workplace. Quick explanation of user panel abilities and structure.
 
 ### Task brief
 
-Instruction how to set an overall style of the blog and customize the structure - in two versions:
+Instruction how to set an overall style of the blog and customize the structure. Presented in two versions:
 * all-in-one,
-* step-by-step.
+* step-by-step (steps 1 to 3).
 
 ### Prerequsites
 
-To set an overall style of the blog, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to make all the setups.
+To set an overall style of the blog, obviously **there is a need to create the blog** using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to make all the setups.
 
 ### All-in-one instruction
 
@@ -72,7 +72,7 @@ To set an overall style of the blog, obviously **there is a need to create the b
 
 ### Step 1 - choosing a style
 
-To set an overall style of the blog, click the **'THEME'** button in the left vertical menu. From the library of themes choose suitable style. After that, there is also possibility to customize it - by clicking the **'CUSTOMIZE'** button at the top of the list. New window with edit options will appear immediately.
+To set an overall style of the blog, click the **'THEME'** button at the user panel menu. From the library of themes choose suitable style. After that, there is also possibility to customize it - by clicking the **'CUSTOMIZE'** button at the top of the list. New window with edit options will appear immediately.
 
 ![Stlz - blgr - stp 1](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_1_V1.png)
 
@@ -91,7 +91,7 @@ In theme editor there is possibility to change some specific features:
 | - | main section width | 'finder' switch on/off |
 | - | - | 'report abuse' switch on/off |
 
-To reset or finish the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
+To reset or save the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
 
 ![Stlz - blgr - stp 2](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_2.png)
 
@@ -99,17 +99,23 @@ To reset or finish the presets, click one of the **ICON BUTTONS** in right lower
 
 ![Stlz - blgr - stp 2 - ex 1]()
 
+### Step 3 - adjusting the layout
+
+To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is a actual framework applied for the blog. Customize structure by grabbing, moving and changing the visibility of the particular bricks (via clicking an 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in right lower corner - by clicking icon buttons ('eye' for preview, 'disc' for save).
+
+![Stlz - blgr - stp 3]( )
+
 ### ADDING A POST
 
 ### Task brief
 
-Instruction how to add a new post for the blog - in two versions:
+Instruction how to add a new post for the blog. Presented in two versions:
 * all-in-one,
-* step-by-step.
+* step-by-step (steps 1 to 4).
 
 ### Prerequisites
 
-To add a new post, obviously **there is a need to create the blog**, using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to add a new post.
+To add a new post, obviously **there is a need to create the blog** using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to add a new post.
 
 ### All-in-one instruction
 
