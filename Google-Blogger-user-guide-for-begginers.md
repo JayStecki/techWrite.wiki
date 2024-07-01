@@ -91,7 +91,7 @@ In theme editor there is possibility to change some specific features:
 | - | main section width | 'finder' switch on/off |
 | - | - | 'report abuse' switch on/off |
 
-To reset or save the presets, click one of the **ICON BUTTONS** in right lower corner ('arrow-sheet' to reset / 'disk' to save the changes).
+To reset or save the presets, click one of the **ICON BUTTONS** in bottom right corner ('arrow-sheet' to reset / 'disk' to save the changes).
 
 ![Stlz - blgr - stp 2](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_2.png)
 
@@ -101,7 +101,7 @@ To reset or save the presets, click one of the **ICON BUTTONS** in right lower c
 
 ### Step 3 - adjusting the layout
 
-To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is a actual framework applied for the blog. Customize structure by grabbing, moving and changing the visibility of the particular bricks (via clicking an 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in right lower corner - by clicking icon buttons ('eye' for preview, 'disc' for save).
+To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is a actual framework applied for the blog. Customize structure by grabbing, moving and changing the visibility of the particular bricks (via clicking an 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in bottom right corner - by clicking **ICON BUTTONS** ('eye' for preview, 'disc' for save).
 
 ![Stlz - blgr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerAdjust_1.png)
 
