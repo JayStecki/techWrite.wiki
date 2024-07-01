@@ -72,7 +72,7 @@ To set an overall style of the blog, obviously **there is a need to create the b
 
 ### Step 1 - choosing a style
 
-To set an overall style of the blog, click the **'THEME'** button at the user panel menu. From the library of themes choose suitable style. After that, there is also possibility to customize it - by clicking the **'CUSTOMIZE'** button at the top of the list. New window with edit options will appear immediately.
+To set an overall style of the blog, click the **'THEME'** button at the user panel menu. From the themes library choose a suitable style. After that, there is also possibility to customize it - by clicking the **'CUSTOMIZE'** button at the top of the list. New window with edit options will appear immediately.
 
 ![Stlz - blgr - stp 1](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_1_V1.png)
 
@@ -97,7 +97,7 @@ To reset or save the presets, click one of the **ICON BUTTONS** in right lower c
 
 ### Customizing examples
 
-![Stlz - blgr - stp 2 - ex 1]()
+![Stlz - blgr - stp 2 - ex 1](https://github.com/JayStecki/techWrite/blob/main/bloggerLook_3.png)
 
 ### Step 3 - adjusting the layout
 
