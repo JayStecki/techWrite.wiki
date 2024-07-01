@@ -103,7 +103,7 @@ To reset or save the presets, click one of the **ICON BUTTONS** in right lower c
 
 To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is a actual framework applied for the blog. Customize structure by grabbing, moving and changing the visibility of the particular bricks (via clicking an 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in right lower corner - by clicking icon buttons ('eye' for preview, 'disc' for save).
 
-![Stlz - blgr - stp 3]( )
+![Stlz - blgr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerAdjust_1.png)
 
 ### ADDING A POST
 
