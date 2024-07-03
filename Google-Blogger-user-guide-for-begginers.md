@@ -227,7 +227,7 @@ To answer or manage the comments, obviously **there is a need to allow the comme
 
 **In post editor** (during the creation process or editing already published post) choose **'OPTION' drop-down button** at right menu. Using radio buttons there is a possibility to allow the comments for each post.
 
-![comments - allow]()
+![comments - allow](https://github.com/JayStecki/techWrite/blob/main/bloggerAllowComments_1.png)
 
 ### Step 2 - publish readers comment
 
@@ -237,7 +237,7 @@ First comment for particular post will be **delivered to author via email**. Rig
 
 ### Step 3 - answering the comments
 
-After publish readers comment, it's easy to find it in **comments list** - inside the **'COMMENTS' button** at user panel menu. By clicking the comment's header it will appear under specific text immediately. Using the 'ANSWER' button there is possibility to reply for every single comment from every single reader.
+After publish readers comment, it's easy to find it in **comments list** - located at user panel menu, under the **'COMMENTS' button**. By clicking comment's header, it will appear under specific text immediately. Using the 'ANSWER' button there is a possibility to reply for every single comment. In comments list author is also able to delete the whole comment or just remove the comment's content - using the **'MANAGE' button** at the top of the list. 
 
 ![comments - answer]()
 
