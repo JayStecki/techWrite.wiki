@@ -101,7 +101,7 @@ To reset or save the presets, click one of the **ICON BUTTONS** in bottom right 
 
 ### Step 3 - adjusting the layout
 
-To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is a actual framework applied for the blog. Customize structure by grabbing, moving and changing the visibility of the particular bricks (via clicking an 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in bottom right corner - by clicking **ICON BUTTONS** ('eye' for preview, 'disc' for save).
+To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is an actual framework, applied for the blog. Customize structure by grabbing and moving the particular bricksa or changing its visibility (by clicking the 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in bottom right corner - by clicking **ICON BUTTONS** ('eye' for preview / 'disc' to save).
 
 ![Stlz - blgr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerAdjust_1.png)
 
