@@ -233,7 +233,7 @@ To answer or manage the comments, obviously **there is a need to allow the comme
 
 First comment for particular post will be **delivered to author via email**. Right there is a possibility to **publish / delete / mark as spam** each comment (you can also resign from moderating comments in your mail box).
 
-![comments - publish]()
+![comments - publish](https://github.com/JayStecki/techWrite/blob/main/bloggerPublishComments_1.png)
 
 ### Step 3 - answering the comments
 
