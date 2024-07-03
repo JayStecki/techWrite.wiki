@@ -50,7 +50,7 @@ Detailed instructions to appropriate work with Blogger.
 
 ### USER PANEL
 
-The author's workplace. Quick explanation of user panel abilities and structure.
+The author's workplace. Quick explanation of **user panel abilities** and structure.
 
 ![functional documentation - blogger user panel](https://github.com/JayStecki/techWrite/blob/main/FD_bloggerUserPanel.png)
 
@@ -58,7 +58,7 @@ The author's workplace. Quick explanation of user panel abilities and structure.
 
 ### Task brief
 
-Instruction how to set an overall style of the blog and customize the structure. Presented in two versions:
+Instruction how to **set an overall style** of the blog and customize the structure. Presented in two versions:
 * all-in-one,
 * step-by-step (steps 1 to 3).
 
