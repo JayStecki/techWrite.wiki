@@ -9,6 +9,7 @@
 > * [Blog style adjustments](#blog-style-adjustments)
 > * [Adding a post](#adding-a-post)
 > * [Checking the statistics](#checking-the-statistics)
+> * [Answering and manage the comments](#answering-and-manage-the-comments)
 3. [Project sharing](#share-and-cooperation)
 
 ## Overview
@@ -183,7 +184,7 @@ Before publishing the post, there is a possibility to check the preview - just *
 
 ### Task brief
 
-Tips how to check the statistics of every post and supervise the overall readers activity.
+Tips how to check the statistics of every post and monitorize the overall readers activity.
 
 ### Prerequisites
 
@@ -211,3 +212,9 @@ In user panel menu choose the **'STATISTICS'** button to see detailed statistics
 | number of total views previous month| - | - |
 
 ![full stats](https://github.com/JayStecki/techWrite/blob/main/bloggerFullStat_1.png)
+
+### ANSWERING AND MANAGE THE COMMENTS
+
+### Task brief
+
+Tips how to answer and manage the comments
