@@ -68,7 +68,7 @@ To set an overall style of the blog, obviously **there is a need to create the b
 
 ### All-in-one instruction
 
-![TOD - blogger - choose overall look]( )
+![TOD - blogger - choose overall look](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerLayoutsetups.png)
 
 ### Step 1 - choosing a style
 
