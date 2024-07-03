@@ -217,4 +217,27 @@ In user panel menu choose the **'STATISTICS'** button to see detailed statistics
 
 ### Task brief
 
-Tips how to answer and manage the comments
+Instruction how to answer and manage the readers comments.
+
+### Prerequistes
+
+To answer or manage the comments, obviously **there is a need to allow the comments** for a particular post. After receive an comment, the author is able to answer or delete it.
+
+### Step 1 - allow the comments
+
+**In post editor** (during the creation process or editing already published post) choose **'OPTION' drop-down button** at right menu. Using radio buttons there is a possibility to allow the comments for each post.
+
+![comments - allow]()
+
+### Step 2 - publish readers comment
+
+First comment for particular post will be **delivered to author via email**. Right there is a possibility to **publish / delete / mark as spam** each comment (you can also resign from moderating comments in your mail box).
+
+![comments - publish]()
+
+### Step 3 - answering the comments
+
+After publish readers comment, it's easy to find it in **comments list** - inside the **'COMMENTS' button** at user panel menu. By clicking the comment's header it will appear under specific text immediately. Using the 'ANSWER' button there is possibility to reply for every single comment from every single reader.
+
+![comments - answer]()
+
