@@ -1,4 +1,4 @@
-![roadmap]()
+![roadmap](https://github.com/JayStecki/techWrite/blob/main/RM_bloggerBegginerUserGuide_V1.png)
 # Table of content
 1. [Overview](#overview)
 > * [Who should read this guide?](#introduction)
