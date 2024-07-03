@@ -235,9 +235,9 @@ First comment for particular post will be **delivered to author via email**. Rig
 
 ![comments - publish](https://github.com/JayStecki/techWrite/blob/main/bloggerPublishComments_1.png)
 
-### Step 3 - answering the comments
+### Step 3 - answering and manage the comments
 
 After publish readers comment, it's easy to find it in **comments list** - located at user panel menu, under the **'COMMENTS' button**. By clicking comment's header, it will appear under specific text immediately. Using the 'ANSWER' button there is a possibility to reply for every single comment. In comments list author is also able to delete the whole comment or just remove the comment's content - using the **'MANAGE' button** at the top of the list. 
 
-![comments - answer]()
+![comments - answer](https://github.com/JayStecki/techWrite/blob/main/bloggerAnswerComment_1.png)
 
