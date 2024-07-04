@@ -229,7 +229,7 @@ To answer or manage the comments, obviously **there is a need to allow the comme
 
 The whole process of answering the comments.
 
-![answer]()
+![answer](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAnsweringComments_1_V1.png)
 
 ### Step 1 - allow the comments
 
