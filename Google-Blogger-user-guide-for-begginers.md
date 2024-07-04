@@ -10,7 +10,7 @@
 > * [Adding a post](#adding-a-post)
 > * [Checking the statistics](#checking-the-statistics)
 > * [Answering and manage the comments](#answering-and-manage-the-comments)
-3. [Project sharing](#share-and-cooperation)
+3. [Reference](#reference)
 
 ## Overview
 
@@ -241,3 +241,12 @@ After publish readers comment, it's easy to find it in **comments list** - locat
 
 ![comments - answer](https://github.com/JayStecki/techWrite/blob/main/bloggerAnswerComment_1.png)
 
+## Reference
+
+### Summary
+
+This short guide contains a few basic and most used functionalites of Google Blogger. If you want to deep dive in Blogger's potential, check the **Google Bloggeer user guide for advanced**.
+
+### Glossary
+
+#createblog, #stylizeblog, #adjustblog, #userpanel, #addnewpost, #attachlink, #attachpicture, #attachvideo, #stylizetext, #checkstatistics, #allowcomments, #publishcomments, #answercomments
