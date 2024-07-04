@@ -217,11 +217,19 @@ In user panel menu choose the **'STATISTICS'** button to see detailed statistics
 
 ### Task brief
 
-Instruction how to answer and manage the readers comments.
+Instruction how to answer and manage the readers comments. Presented in two versions:
+* all-in-one,
+* step-by-step (steps 1 to 3).
 
 ### Prerequistes
 
 To answer or manage the comments, obviously **there is a need to allow the comments** for a particular post. After receive an comment, the author is able to answer or delete it.
+
+### All-in-one instruction
+
+The whole process of answering the comments.
+
+![answer]()
 
 ### Step 1 - allow the comments
 
