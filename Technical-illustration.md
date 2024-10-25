@@ -1,5 +1,5 @@
 ## Overview
-Technical drawings of architectural structures (buildings, bridges, wind turbines, etc.), including detailed system of steel made reinforcement for concrete structures. Detailed list of steel elements for every drawing - ready to order for each building site.
+Technical drawings of architectural structures (buildings, bridges, wind turbines, etc.), including detailed system of steel made reinforcement for concrete structures. Detailed list of steel elements for every drawing - ready to order for each building site. Every drawing is strictly ordered by technical norms and graphic standards.
 
 ### Building in Frankfurt / Ceiling over 3nd floor / reinforcement plan for upper layer
 * top view,
@@ -8,7 +8,7 @@ Technical drawings of architectural structures (buildings, bridges, wind turbine
 * system scheme,
 * detailed steel list.
 
-![b-26-drawing]()
+![b-26-drawing](https://github.com/JayStecki/techWrite/blob/main/B-26_byJS_2018.png)
 
 ### Building in Frankfurt / Ceiling over 2nd floor / reinforcement plan for upper layer
 * top view,
