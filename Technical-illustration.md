@@ -142,5 +142,24 @@ Complete architectural and urbanistic projects, presented as three-dimensional m
 
 ![building-Nysa-floorplan3](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA7_byJS_2012.png)
 
-
 ### Shopping center / masterplan, perspective views, isometric view.
+
+![mall-1]()
+
+![mall-2]()
+
+![mall-3]()
+
+![mall-4]()
+
+![mall-5]()
+
+![mall-6]()
+
+![mall-7]()
+
+![mall-8]()
+
+### Glossary
+
+#technicalIllustration #technicalDrawing
