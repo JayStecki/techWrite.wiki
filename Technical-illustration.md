@@ -75,7 +75,7 @@ Technical drawings of architectural structures (buildings, bridges, wind turbine
 * specific details,
 * simple steel list.
 
-![a-3-drawing]()
+![a-3-drawing](https://github.com/JayStecki/techWrite/blob/main/CASTORAMA_fundament_byJS_2013.png)
 
 ## 3d technical illustrations
 
@@ -109,3 +109,10 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ![fair stand](https://github.com/JayStecki/techWrite/blob/main/STOISKO_byJS_2014.jpg)
 
+### Pharmacy building / perspective views
+
+![pharamacy-1]()
+
+![pharamacy-2]()
+
+![pharamacy-3]()
