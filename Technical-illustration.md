@@ -144,21 +144,21 @@ Complete architectural and urbanistic projects, presented as three-dimensional m
 
 ### Shopping center / masterplan, perspective views, isometric view.
 
-![mall-1]()
+![mall-1](https://github.com/JayStecki/techWrite/blob/main/MOL1_byJS_2013.png)
 
-![mall-2]()
+![mall-2](https://github.com/JayStecki/techWrite/blob/main/MOL2_byJS_2013.png)
 
-![mall-3]()
+![mall-3](https://github.com/JayStecki/techWrite/blob/main/MOL3_byJS_2013.png)
 
-![mall-4]()
+![mall-4](https://github.com/JayStecki/techWrite/blob/main/MOL4_byJS_2013.png)
 
-![mall-5]()
+![mall-5](https://github.com/JayStecki/techWrite/blob/main/MOL5_byJS_2013.png)
 
-![mall-6]()
+![mall-6](https://github.com/JayStecki/techWrite/blob/main/MOL6_byJS_2013.png)
 
-![mall-7]()
+![mall-7](https://github.com/JayStecki/techWrite/blob/main/MOL7_byJS_2013.png)
 
-![mall-8]()
+![mall-8](https://github.com/JayStecki/techWrite/blob/main/MOL8_byJS_2013.png)
 
 ### Glossary
 
