@@ -53,3 +53,7 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 ### Pavilion with lookout tower / perspective view
 
 ![pavilion + lookout point](https://github.com/JayStecki/techWrite/blob/main/PAWILON_byJS_2014.png)
+
+### Camping site with outdoor gym / perspective view
+
+![camping + gym]()
