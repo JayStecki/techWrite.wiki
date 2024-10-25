@@ -128,19 +128,19 @@ Complete architectural and urbanistic projects, presented as three-dimensional m
 
 ### Residential building / site plan, perspective views, floor plans
 
-![building-Nysa-site]()
+![building-Nysa-site](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA1_byJS_2012.png)
 
-![building-Nysa-topView]()
+![building-Nysa-topView](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA2_byJS_2012.png)
 
-![building-Nysa-frontView]()
+![building-Nysa-frontView](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA3_byJS_2012.png)
 
-![building-Nysa-rearView]()
+![building-Nysa-rearView](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA4_byJS_2012.png)
 
-![building-Nysa-floorplan1]()
+![building-Nysa-floorplan1](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA5_byJS_2012.png)
 
-![building-Nysa-floorplan2]()
+![building-Nysa-floorplan2](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA6_byJS_2012.png)
 
-![building-Nysa-floorplan3]()
+![building-Nysa-floorplan3](https://github.com/JayStecki/techWrite/blob/main/KAMIENICA7_byJS_2012.png)
 
 
 ### Shopping center / masterplan, perspective views, isometric view.
