@@ -113,6 +113,6 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ![pharamacy-1](https://github.com/JayStecki/techWrite/blob/main/APTEKA1_byJS_2013.png)
 
-![pharamacy-2]()
+![pharamacy-2](https://github.com/JayStecki/techWrite/blob/main/APTEKA2_byJS_2013.png)
 
-![pharamacy-3]()
+![pharamacy-3](https://github.com/JayStecki/techWrite/blob/main/APTEKA3_byJS_2013.png)
