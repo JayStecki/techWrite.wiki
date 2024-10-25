@@ -111,7 +111,7 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ### Pharmacy building / perspective views
 
-![pharamacy-1]()
+![pharamacy-1](https://github.com/JayStecki/techWrite/blob/main/APTEKA1_byJS_2013.png)
 
 ![pharamacy-2]()
 
