@@ -51,6 +51,15 @@ Technical drawings of architectural structures (buildings, bridges, wind turbine
 
 ![a-1-drawing](https://github.com/JayStecki/techWrite/blob/main/A-1_byJS_2016.png)
 
+### Building in Stuttgart / Groundfloor / reinforcement plan for particular walls, pillars and beams
+* front view,
+* crosssections,
+* specific details,
+* system scheme,
+* detailed steel list.
+
+![a-2-drawing](https://github.com/JayStecki/techWrite/blob/main/A-2_byJS_2016.png)
+
 ### Building in Dresden / Groundfloor / reinforcement plan for particular walls, pillars and beams
 * front view,
 * crosssections,
@@ -58,7 +67,7 @@ Technical drawings of architectural structures (buildings, bridges, wind turbine
 * system scheme,
 * detailed steel list.
 
-![a-2-drawing]()
+![a-3-drawing]()
 
 ## 3d technical illustrations
 
