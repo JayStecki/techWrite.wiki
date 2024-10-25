@@ -42,6 +42,15 @@ Technical drawings of architectural structures (buildings, bridges, wind turbine
 
 ![b-16-drawing](https://github.com/JayStecki/techWrite/blob/main/B-16_byJS_2018.png)
 
+### Building in Stuttgart / Groundfloor / reinforcement plan for particular walls, pillars and beams
+* front view,
+* crosssections,
+* specific details,
+* system scheme,
+* detailed steel list.
+
+![a-1-drawing]()
+
 ## 3d technical illustrations
 
 Concepts of architectural and engineering structures, presented as three-dimensional models (perspective and isometric versions).
@@ -72,4 +81,5 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ### Trade fair stand / isometric view + material design
 
-![fair stand]()
+![fair stand](https://github.com/JayStecki/techWrite/blob/main/STOISKO_byJS_2014.jpg)
+
