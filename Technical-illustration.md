@@ -64,4 +64,8 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ### Camping entrance / isometric view
 
-![entrance]()
+![entrance](https://github.com/JayStecki/techWrite/blob/main/WEJ%C5%9ACIE_byJS_2014.png)
+
+### Camping signpost / isometric view
+
+![signpost]()
