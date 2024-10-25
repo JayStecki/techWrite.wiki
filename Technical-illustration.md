@@ -2,6 +2,11 @@
 
 Portfolio of my technical illustrations and drawings - mostly from urbanistic, architectural and engineering fields - including 2d and 3d objects. Album with constant update.
 
+
+| 2d | 3d | 2d + 3d |
+--- | --- | ---
+| technical drawings | technical illustrations | drawings + illustrations combo |
+
 ## 2d technical drawings
 Technical drawings of architectural structures (buildings, bridges, wind turbines, etc.), including detailed system of steel made reinforcement for concrete structures. Detailed list of steel elements for every drawing - ready to order for each building site. Every drawing is strictly ordered by technical norms and graphic standards.
 
