@@ -56,4 +56,8 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ### Camping site with outdoor gym / perspective view
 
-![camping + gym]()
+![camping + gym](https://github.com/JayStecki/techWrite/blob/main/SZLAK_TURYST_byJS_2014.png)
+
+### Camping bench / isometric view
+
+![bench]()
