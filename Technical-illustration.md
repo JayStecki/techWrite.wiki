@@ -67,6 +67,14 @@ Technical drawings of architectural structures (buildings, bridges, wind turbine
 * system scheme,
 * detailed steel list.
 
+![a-3-drawing](https://github.com/JayStecki/techWrite/blob/main/A-3_byJS_2016.png)
+
+### Storage yard in Jelenia Góra / Substructure/ concrete and reinforcement project
+* front and side views,
+* crosssections,
+* specific details,
+* simple steel list.
+
 ![a-3-drawing]()
 
 ## 3d technical illustrations
