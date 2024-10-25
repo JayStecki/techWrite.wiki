@@ -121,3 +121,26 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 ![pharamacy-2](https://github.com/JayStecki/techWrite/blob/main/APTEKA2_byJS_2013.png)
 
 ![pharamacy-3](https://github.com/JayStecki/techWrite/blob/main/APTEKA3_byJS_2013.png)
+
+## 2d + 3d technical drawings + technical illustrations combo
+
+Complete architectural and urbanistic projects, presented as three-dimensional models (perspective & isometric) and dwo-dimensional drawings (top views).
+
+### Residential building / site plan, perspective views, floor plans
+
+![building-Nysa-site]()
+
+![building-Nysa-topView]()
+
+![building-Nysa-frontView]()
+
+![building-Nysa-rearView]()
+
+![building-Nysa-floorplan1]()
+
+![building-Nysa-floorplan2]()
+
+![building-Nysa-floorplan3]()
+
+
+### Shopping center / masterplan, perspective views, isometric view.
