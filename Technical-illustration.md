@@ -68,4 +68,8 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ### Camping signpost / isometric view
 
-![signpost]()
+![signpost](https://github.com/JayStecki/techWrite/blob/main/ZNAKI_byJS_2014.png)
+
+### Trade fair stand / isometric view + material design
+
+![fair stand]()
