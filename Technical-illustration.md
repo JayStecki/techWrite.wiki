@@ -60,4 +60,8 @@ Concepts of architectural and engineering structures, presented as three-dimensi
 
 ### Camping bench / isometric view
 
-![bench]()
+![bench](https://github.com/JayStecki/techWrite/blob/main/%C5%81AWKA_byJS_2014.png)
+
+### Camping entrance / isometric view
+
+![entrance]()
