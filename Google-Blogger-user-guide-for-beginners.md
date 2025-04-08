@@ -107,7 +107,11 @@ Save the changes by clicking 'disc' icon in bottom right corner.
 
 ### Step 3 - Adjusting the layout
 
-To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. Inside the right window there is an actual framework, applied for the blog. Customize structure by grabbing and moving the particular bricksa or changing its visibility (by clicking the 'eye' icon). To edit specific section, just click the 'pen' icon. Save and preview mode are available in bottom right corner - by clicking **ICON BUTTONS** ('eye' for preview / 'disc' to save).
+To set a structure of the blog, click the **'LAYOUT'** button at the user panel menu. The framework, applied for the blog, is in the right window.  
+Customize the structure by grabbing and moving a particular brick or change visibility of a brick by clicking the 'eye' icon.  
+To edit specific section,  click the 'pen' icon.  
+Preview the layout by clicking 'eye' icon in bottom right corner.
+Save the layout by clicking 'disc' icon in bottom right corner.
 
 ![Stlz - blgr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerAdjust_1.png)
 
@@ -121,7 +125,7 @@ Instruction how to add a new post for the blog. Presented in two versions:
 
 ### Prerequisites
 
-To add a new post, obviously **there is a need to create the blog** using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to add a new post.
+To add a new post, obviously **there is a need to create the blog** using blogger creator. After register and choose the title, you receive an access to user panel, where you can add a new post.
 
 ### All-in-one instruction
 
@@ -129,15 +133,15 @@ The whole process of adding and stylizing a new post.
 
 ![task-oriented documentation - add & edit a new post](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAddNewPost.png)
 
-### Step 1 - start writing
+### Step 1 - Start writing
 
 To start preparing a new post, click the button **'+ ADD NEW POST'** at the top of user panel menu (click the 'hamburger button' to fold or unfold the menu). The new window with editor will appear immediately.
 
 ![task oriented documentation - blogger - step 1](https://github.com/JayStecki/techWrite/blob/main/bloggerPostAdd_1.png)
 
-### Step 2 - writing and stylizing the text
+### Step 2 - Writing and stylizing the text
 
-In editor, the white space with flashing cursor is ready to fill in. Using the **upper horizontal bar,** there is a possibility to organize and stylize text with common features:
+In editor, the white space with flashing cursor is ready to fill in. Use the **upper horizontal bar,** to organize and stylize text with common features:
 
 | Organize | Stylization |
 --- | --- 
@@ -152,20 +156,20 @@ In editor, the white space with flashing cursor is ready to fill in. Using the *
 
 ![task oriented documentation - blogger - step 2](https://github.com/JayStecki/techWrite/blob/main/bloggerPostMenu_2.png)
 
-### Step 3 - attaching additionals
+### Step 3 - Attaching additionals
 
-In editor, also at the **upper horizontal bar**, there is possiblity to expand text with:
+In editor, also at the **upper horizontal bar**, you can expand text with:
 * add new link,
 * add new picture,
 * add new video, 
 * add symbol and icon.
-After that, under every object an **additional menu** will appear - to help place it in right order or modify (size, justification, description).
+After that, under every object an **additional menu** will appear - helping you place it or modify (size, justification, description).
 
 ![TOD - blggr - stp 3](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_2b.png)
 
-### Step 4 - title, tags, preview and publishing
+### Step 4 - Title, tags, preview and publishing
 
-Over the upper horizontal bar, there is a **row to type the title**. On the **right vertical menu**, there is a place to put some informations about the post, including:
+Over the upper horizontal bar, there is a **row to type the title**. On the **right vertical menu**, you can add some informations about the post, including:
 * adding tags,
 * setting date and time,
 * creating direct link,
@@ -174,7 +178,7 @@ Over the upper horizontal bar, there is a **row to type the title**. On the **ri
 
 ![TOD - blogger - stp 4](https://github.com/JayStecki/techWrite/blob/main/bloggerPost_7.png)
 
-Before publishing the post, there is a possibility to check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, Blogger will automatically switch to user panel and update the list of existing posts.
+Before publishing the post, you can check the preview - just **click the button 'PREVIEW'** at the top of right vertical menu. Next there is also an **orange button 'PUBLISH'** to complete the task. After publishing the post, Blogger will automatically switch to user panel and update the list of existing posts.
 
 | Preview mode | Publish mode |
 --- | ---
@@ -191,17 +195,17 @@ Tips how to check the statistics of every post and monitorize the overall reader
 
 ### Prerequisites
 
-To check the statistics, obviously **there is a need to create the posts** using user panel. After publish and share the content, the author is able to monitor the blog's traffic.
+To check the statistics, obviously **there is a need to create the posts** using user panel. After publish and share the content, you can monitor the blog's traffic.
 
-### Option 1 - quick view
+### Option 1 - Quick view
 
-Every activities on the blog page generated by the readers (reading or just visiting) are monitorized. In user panel **posts list** there is a possibility to see the **quick stats for every post**.
+Every activities on the blog page, generated by the readers (reading or just visiting) are monitorized. In user panel **posts list** you can see the **quick stats for every post**.
 
 ![quick stats](https://github.com/JayStecki/techWrite/blob/main/bloggerQuickStat_1.png)
 
-### Option 2 - full statistics
+### Option 2 - Full statistics
 
-In user panel menu choose the **'STATISTICS'** button to see detailed statistics of the blog. Top tables contains general statistcs, graphic charts and list below presented more detailed data (by using the drop-down there is also possibility to select a suitable time period).
+In user panel menu choose the **'STATISTICS'** button to see detailed statistics of the blog. Top tables contains general statistcs, graphic charts and list below presented more detailed data (by using the drop-down you can select a suitable time period).
 
 | General statistics | Graphic chart statistics | List statistics |
 --- | --- | ---
@@ -226,7 +230,7 @@ Instruction how to answer and manage the readers comments. Presented in two vers
 
 ### Prerequistes
 
-To answer or manage the comments, obviously **there is a need to allow the comments** for a particular post. After receive an comment, the author is able to answer or delete it.
+To answer or manage the comments, obviously **there is a need to allow the comments** for a particular post. After receive an comment, you can answer or delete it.
 
 ### All-in-one instruction
 
@@ -234,21 +238,21 @@ The whole process of answering the comments.
 
 ![answer](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerAnsweringComments_1_V1.png)
 
-### Step 1 - allow the comments
+### Step 1 - Allow the comments
 
-**In post editor** (during the creation process or editing already published post) choose **'OPTION' drop-down button** at right menu. Using radio buttons there is a possibility to allow the comments for each post.
+**In post editor** (during the creation process or editing already published post) choose **'OPTION' drop-down button** at right menu. Using radio buttons you can allow the comments for each post.
 
 ![comments - allow](https://github.com/JayStecki/techWrite/blob/main/bloggerAllowComments_1.png)
 
-### Step 2 - publish readers comment
+### Step 2 - Publish readers comment
 
-First comment for particular post will be **delivered to author via email**. Right there is a possibility to **publish / delete / mark as spam** each comment (you can also resign from moderating comments in your mail box).
+First comment for particular post will be **delivered to author via email**. In your email box you can **publish / delete / mark as spam** each comment (you can also resign from moderating comments via your mail box).
 
 ![comments - publish](https://github.com/JayStecki/techWrite/blob/main/bloggerPublishComments_1.png)
 
-### Step 3 - answering and manage the comments
+### Step 3 - Answering and manage the comments
 
-After publish readers comment, it's easy to find it in **comments list** - located at user panel menu, under the **'COMMENTS' button**. By clicking comment's header, it will appear under specific text immediately. Using the 'ANSWER' button there is a possibility to reply for every single comment. In comments list author is also able to delete the whole comment or just remove the comment's content - using the **'MANAGE' button** at the top of the list. 
+After publish readers comment, it's easy to find it in **comments list** - located at user panel menu, under the **'COMMENTS' button**. By clicking comment's header, it will appear under specific text immediately. Using the 'ANSWER' button you can reply for every single comment. In comments list author is also able to delete the whole comment or just remove the comment's content - using the **'MANAGE' button** at the top of the list. 
 
 ![comments - answer](https://github.com/JayStecki/techWrite/blob/main/bloggerAnswerComment_1.png)
 
