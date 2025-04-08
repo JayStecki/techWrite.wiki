@@ -14,9 +14,11 @@
 
 ## Overview
 
-Blogger by Google is a web platform to easily blogging on the Internet. **To start** creating a blog, **go to Blogger page** and register Google account (if you're already Google user - just verify it):
+Blogger by Google is a web platform to easily blogging on the Internet. **To start** creating a blog, **go to Blogger page** and register your Google account:
 
 https://www.blogger.com/about/?bpli=1
+
+If you are already Google user - verify your account.
 
 ![create a blog on Blogger](https://github.com/JayStecki/techWrite/blob/main/blogger_accountCreate.png)
 
