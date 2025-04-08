@@ -71,7 +71,7 @@ Instruction how to **set an overall style** of the blog and customize the struct
 
 To set an overall style of the blog, obviously **there is a need to create the blog** using blogger creator. After register and choosing the title, author receive an access to user panel, where is able to make all the setups.
 
-### All-in-one instruction
+### Blog style adjustments - all-in-one
 
 ![TOD - blogger - choose overall look](https://github.com/JayStecki/techWrite/blob/main/TOD_bloggerLayoutsetups.png)
 
@@ -127,7 +127,7 @@ Instruction how to add a new post for the blog. Presented in two versions:
 
 To add a new post, obviously **there is a need to create the blog** using blogger creator. After register and choose the title, you receive an access to user panel, where you can add a new post.
 
-### All-in-one instruction
+### Adding a post - all-in-one
 
 The whole process of adding and stylizing a new post.
 
@@ -232,7 +232,7 @@ Instruction how to answer and manage the readers comments. Presented in two vers
 
 To answer or manage the comments, obviously **there is a need to allow the comments** for a particular post. After receive an comment, you can answer or delete it.
 
-### All-in-one instruction
+### Answering and manage the comments - all-in-one
 
 The whole process of answering the comments.
 
